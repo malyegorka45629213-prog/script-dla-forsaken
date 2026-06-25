@@ -1,4 +1,5 @@
--- egor745top6 Made by Naiko Exploits --
+-- egor745top6 - Zum1x HAK --
+-- Script Made by egor745top6 | V1.51 --
 
 if workspace.DistributedGameTime < 4 then
 	task.wait(4 - workspace.DistributedGameTime)
@@ -1967,9 +1968,9 @@ end
 
 FeatureLoadout["ExploitFunctions"]["TabAttributes"]["DisplayTitle"] = string.format(
     "Script Made by %s | %s    ",
-    RichTextGradientColor("Naiko Exploits",{Color3.fromRGB(0, 255, 128),Color3.fromRGB(0, 102, 255)}),
+    RichTextGradientColor("egor745top6",{Color3.fromRGB(0, 255, 128),Color3.fromRGB(0, 102, 255)}),
     RichTextGradientColor("V"..Version,{Color3.fromRGB(87, 160, 255),Color3.fromRGB(0, 132, 255)})
-) -- Tryna edit something here?? i can see that... you ain taking no credit you know..
+)
 
 FeatureLoadout["Visuals"]["DisableNoliNPC"]["DisplayTitle"] = string.format("Disable %s NPC", RichTextGradientColor("Noli's",{Color3.fromRGB(130, 72, 255), Color3.fromRGB(77, 0, 185)}))
 FeatureLoadout["Visuals"]["Disable007n7NPC"]["DisplayTitle"] = string.format("Disable %s NPC", RichTextGradientColor("007n7's",{Color3.fromRGB(117, 161, 255), Color3.fromRGB(13, 70, 175)}))
